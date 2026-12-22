@@ -44,7 +44,7 @@
         "probe-image-size": "^7.3.0",
         "multer": "^2.5.0",
         "mongoose": "^9.13.4",
-        "probe-image-size": "^7.4.0",
+        "probe-image-size": "^7.5.0",
         "passport": "^0.7.0",
         "passport-google-oauth20": "^2.0.0",
         "passport-local": "^1.0.0",
